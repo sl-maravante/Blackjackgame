@@ -1,0 +1,33 @@
+body{
+    margin: 0;
+    text-align: center;
+    background-image: url("./images.jpeg");
+    color:wheat
+}
+
+#buttonContainer{
+    display: grid;
+    width: 100px;
+    text-align: center;
+    margin: auto;
+}
+
+h1{
+     color:red
+}
+
+button{
+    margin-top: 5px;
+    border: 2px solid wheat;
+    font-family: 'Times New Roman', Times, serif;
+    padding: 10px 5px;
+    font-weight: bold;
+}
+
+.main{
+    background-color: black;
+    width:500px;
+    margin:auto;
+    margin-top: 150px;
+    padding: 10px 10px;
+}
